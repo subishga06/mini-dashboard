@@ -1,0 +1,139 @@
+/* RESET & BASE */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  background-color: #1f2933;
+  color: #ffffff;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 14px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:focus,
+a:focus,
+.card:focus {
+  outline: 3px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+/* NAVIGATION */
+nav {
+  display: none;
+  flex-direction: column;
+  background-color: #374151;
+}
+
+nav.open {
+  display: flex;
+}
+
+nav a {
+  color: white;
+  padding: 10px 16px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #4b5563;
+}
+
+/* MAIN */
+main {
+  padding: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* FILTER BUTTON */
+#filterBtn {
+  margin-bottom: 20px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  margin: 20% auto;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 12px;
+  background-color: #1f2933;
+  color: white;
+  font-size: 14px;
+}
+
+/* RESPONSIVE (DESKTOP) */
+@media (min-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: row;
+  }
+
+  nav a {
+    border-right: 1px solid #4b5563;
+  }
+
+  nav a:last-child {
+    border-right: none;
+  }
+}

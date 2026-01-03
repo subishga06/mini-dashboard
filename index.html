@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Accessible Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header role="banner">
+    <h1 tabindex="0">Dashboard</h1>
+    <button id="menuBtn" aria-label="Toggle navigation menu">
+      ☰ Menu
+    </button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav id="nav" role="navigation" aria-label="Main Navigation">
+    <a href="#" tabindex="0">Home</a>
+    <a href="#" tabindex="0">Reports</a>
+    <a href="#" tabindex="0">Settings</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main role="main">
+
+    <!-- DYNAMIC CARDS -->
+    <section
+      class="cards"
+      id="cardContainer"
+      aria-label="Dashboard statistics"
+    >
+      <!-- Cards will be injected here using JavaScript -->
+    </section>
+
+    <!-- SORT BUTTON -->
+    <button id="filterBtn" aria-label="Sort dashboard cards by value">
+      Sort by Value
+    </button>
+
+    <!-- MODAL BUTTON -->
+    <button id="openModal" aria-haspopup="dialog">
+      Show Info
+    </button>
+
+  </main>
+
+  <!-- MODAL -->
+  <div
+    class="modal"
+    id="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-content">
+      <p id="modalTitle">This dashboard displays dynamic data.</p>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <p>© 2026 Mini Dashboard Project</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+
+</html>
